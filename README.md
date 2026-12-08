@@ -3,7 +3,7 @@
 **Program:** Networkwalks Cybersecurity — Week 4  
 **Assessment type:** Black-box web application penetration test  
 **Target:** `https://medirozahospital.com`  
-**Pentester named in the submitted report:** Ahmad Ghaffari  
+**Pentester name:** Ahmad Ghaffari  
 **Report date:** 30 November 2026
 
 ## Project overview
